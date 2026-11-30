@@ -244,10 +244,15 @@
       font-weight: 600;
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      transition: border-color 0.2s, transform 0.2s;
+      gap: 12px;
+      transition: border-color 0.2s;
     }
-    .platform-tag:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .platform-tag:hover { border-color: var(--accent); }
+    /* Each network's official mark (same files as the Upload-Post dashboard), unmodified: same
+       30x30 box for all, never recoloured, filtered or transformed. YouTube = the brand.youtube
+       icon (30x21, >= 20 px tall); white versions of the black-or-white marks on this dark page.
+       12 px to the label keeps the clear space YouTube asks for (width of the play triangle). */
+    .platform-mark { width: 30px; height: 30px; object-fit: contain; flex-shrink: 0; display: block; }
 
     /* Code */
     .quickstart { padding: 80px 0; }
@@ -477,16 +482,16 @@
       <h2 class="section-title">One API Call. Every Platform.</h2>
       <p class="section-subtitle">Upload-Post handles posting to all platforms simultaneously. Same content, different algorithms, maximum reach.</p>
       <div class="platform-grid">
-        <div class="platform-tag">🎵 TikTok</div>
-        <div class="platform-tag">📸 Instagram</div>
-        <div class="platform-tag">▶️ YouTube</div>
-        <div class="platform-tag">💼 LinkedIn</div>
-        <div class="platform-tag">🐦 X (Twitter)</div>
-        <div class="platform-tag">📘 Facebook</div>
-        <div class="platform-tag">🧵 Threads</div>
-        <div class="platform-tag">📌 Pinterest</div>
-        <div class="platform-tag">🤖 Reddit</div>
-        <div class="platform-tag">🦋 Bluesky</div>
+        <div class="platform-tag"><img class="platform-mark" src="assets/brand/tiktok-white.svg" alt="" width="30" height="30">TikTok</div>
+        <div class="platform-tag"><img class="platform-mark" src="assets/brand/instagram-white.svg" alt="" width="30" height="30">Instagram</div>
+        <div class="platform-tag"><img class="platform-mark" src="assets/brand/yt_icon_red_digital_trimmed.png" alt="" width="30" height="30">YouTube</div>
+        <div class="platform-tag"><img class="platform-mark" src="assets/brand/linkedin.svg" alt="" width="30" height="30">LinkedIn</div>
+        <div class="platform-tag"><img class="platform-mark" src="assets/brand/x-white.svg" alt="" width="30" height="30">X (Twitter)</div>
+        <div class="platform-tag"><img class="platform-mark" src="assets/brand/facebook.svg" alt="" width="30" height="30">Facebook</div>
+        <div class="platform-tag"><img class="platform-mark" src="assets/brand/threads-white.svg" alt="" width="30" height="30">Threads</div>
+        <div class="platform-tag"><img class="platform-mark" src="assets/brand/pinterest.svg" alt="" width="30" height="30">Pinterest</div>
+        <div class="platform-tag"><img class="platform-mark" src="assets/brand/reddit.svg" alt="" width="30" height="30">Reddit</div>
+        <div class="platform-tag"><img class="platform-mark" src="assets/brand/bluesky.svg" alt="" width="30" height="30">Bluesky</div>
       </div>
     </div>
   </section>
